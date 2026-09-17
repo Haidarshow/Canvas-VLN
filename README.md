@@ -62,7 +62,9 @@ dependencies. Keep NumPy on the 1.26 series.
 Clone this repository and the frozen InternNav scaffold:
 
 ~~~bash
-git clone <ANONYMOUS_CODE_REPOSITORY> Canvas-VLN
+curl -L https://anonymous.4open.science/api/repo/Canvas-VLN-C3A6/zip \
+  -o Canvas-VLN.zip
+unzip Canvas-VLN.zip
 cd Canvas-VLN
 
 mkdir -p baselines
