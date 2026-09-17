@@ -1,0 +1,37 @@
+run_name: canvas_vln
+dataset: rxr
+language: en
+splits: [val_unseen]
+checkpoint: checkpoints/canvas-vln
+camera_config: configs/camera.yaml
+scene_root: data/raw
+annotation_dir: data/raw/rxr
+internnav_config: baselines/InternNav/scripts/eval/configs/vln_rxr.yaml
+memory:
+  mode: getm
+  include_transition: true
+  prompt_style: concise_role_shtt
+generation:
+  do_sample: false
+  num_beams: 1
+  max_new_tokens: 128
+actions:
+  forward_step_m: 0.25
+  turn_angle_deg: 15
+  forward_budget: 2
+  max_episode_actions: 500
+  success_distance_m: 3.0
+save_trajectories: true
+resume: true
+output_dir: results/eval/canvas_vln/rxr_en_val_unseen
+
+short_horizon_turn_trace:
+  max_turns: 6
+  translation_reset_m: 0.05
+turn_cycle_verifier:
+  enabled: false
+  window: 6
+  max_translation_m: 0.05
+  max_net_yaw_deg: 20.0
+  recovery_turn_deg: 15.0
+  max_recoveries: 1
