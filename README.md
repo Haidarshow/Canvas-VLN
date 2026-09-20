@@ -132,8 +132,8 @@ instructions. The expected evaluation sizes are:
 | Dataset | Split | Episodes |
 |---|---|---:|
 | R2R-CE | val_unseen | 1,839 |
-| RxR-CE English | val_unseen, full conservative set | 3,669 |
-| RxR-CE English | val_unseen, reachable-only primary set | 3,570 |
+| RxR-CE | val_unseen, full conservative set | 3,669 |
+| RxR-CE | val_unseen, reachable-only primary set | 3,570 |
 
 ## Checkpoint
 
