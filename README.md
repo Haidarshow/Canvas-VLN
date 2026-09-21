@@ -140,13 +140,7 @@ instructions. The expected evaluation sizes are:
 Download the separately released Hugging Face checkpoint into the path used by the
 frozen evaluation configs:
 
-~~~bash
-hf download <HF_MODEL_ID> --local-dir checkpoints/canvas-vln
-~~~
-
-Before publishing this anonymous repository, replace **<HF_MODEL_ID>** with the
-anonymous Hugging Face model identifier. The directory must contain both the model
-weights and the saved Qwen3-VL processor/tokenizer files.
+https://anonymous-hf.com/a/vwmxvfob8rlg/
 
 ## Reproduce validation metrics
 
