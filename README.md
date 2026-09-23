@@ -6,17 +6,13 @@ Anonymous code release for **Canvas-VLN**, a continuous vision-and-language navi
 Canvas-VLN predicts one of three outputs at every decision:
 
 - an ordered pixel trajectory on the current 35-degree downward trajectory canvas;
-- **TURN_LEFT n** or **TURN_RIGHT n**, where each turn unit is 15 degrees;
+- **TURN_LEFT k** or **TURN_RIGHT k**, where each turn unit is 15 degrees;
 - **STOP**.
 
 The model receives a horizontal RGB observation for semantic context, a trajectory
 canvas for pixel-space motion prediction, and Gated Execution-Trajectory Memory
 (GETM). GETM draws the robot's executed path on historical anchor images and links
 local coordinate frames with concise natural-language turn transitions.
-
-This is an evaluation-only release. It contains the inference/controller code and
-frozen R2R-CE and RxR-CE English validation configurations needed to reproduce the
-reported metrics from a separately released Hugging Face checkpoint.
 
 ## Repository layout
 
@@ -120,14 +116,13 @@ data/raw/
         └── val_unseen_guide_gt.json.gz
 ~~~
 
-Generate the deterministic English-only RxR guide file:
+Generate the RxR guide file:
 
 ~~~bash
 bash scripts/prepare_rxr.sh data/raw/rxr
 ~~~
 
-This creates **val_unseen_guide_en.json.gz** while keeping both en-US and en-IN
-instructions. The expected evaluation sizes are:
+The expected evaluation sizes are:
 
 | Dataset | Split | Episodes |
 |---|---|---:|
@@ -204,22 +199,6 @@ connected components. The full 3,669-episode conservative result remains in
 Do not replace geodesic distance with Euclidean distance, repair the navmesh, or
 select exclusions from model outputs. These changes produce metrics that are not
 comparable to the reported protocol.
-
-## Output protocol
-
-The model must return exactly one of:
-
-~~~text
-[(u1,v1),(u2,v2),...]
-TURN_LEFT n
-TURN_RIGHT n
-STOP
-~~~
-
-Pixel coordinates always refer to the current trajectory canvas, never the
-horizontal RGB image. The controller projects valid waypoints through depth,
-rejects unsafe geometry, and executes at most the configured forward budget before
-requesting another prediction.
 
 ## License
 
