@@ -122,14 +122,6 @@ Generate the RxR guide file:
 bash scripts/prepare_rxr.sh data/raw/rxr
 ~~~
 
-The expected evaluation sizes are:
-
-| Dataset | Split | Episodes |
-|---|---|---:|
-| R2R-CE | val_unseen | 1,839 |
-| RxR-CE | val_unseen, full conservative set | 3,669 |
-| RxR-CE | val_unseen, reachable-only primary set | 3,570 |
-
 ## Checkpoint
 
 Download the separately released Hugging Face checkpoint into the path used by the
