@@ -21,7 +21,7 @@ local coordinate frames with concise natural-language turn transitions.
 ├── configs/
 │   ├── camera.yaml
 │   ├── eval_r2r_val_unseen.yaml
-│   ├── eval_rxr_en_val_unseen.yaml
+│   ├── eval_rxr_val_unseen.yaml
 │   └── subsets/rxr_val_unseen_geodesic_invalid.json
 ├── scripts/
 │   ├── evaluate.sh
