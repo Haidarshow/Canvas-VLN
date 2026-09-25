@@ -160,7 +160,7 @@ Run either dataset independently:
 
 ~~~bash
 CANVAS_VLN_GPUS=8 bash scripts/evaluate.sh configs/eval_r2r_val_unseen.yaml
-CANVAS_VLN_GPUS=8 bash scripts/evaluate.sh configs/eval_rxr_en_val_unseen.yaml
+CANVAS_VLN_GPUS=8 bash scripts/evaluate.sh configs/eval_rxr_val_unseen.yaml
 ~~~
 
 Evaluation is episode-resumable. Re-running the same command reads all rank JSONL
@@ -174,7 +174,7 @@ results/eval/canvas_vln/
 │   ├── episodes.jsonl
 │   ├── summary.json
 │   └── trajectories/
-└── rxr_en_val_unseen/val_unseen/
+└── rxr_val_unseen/val_unseen/
     ├── episodes.jsonl
     ├── summary.json
     ├── summary_reachable.json
