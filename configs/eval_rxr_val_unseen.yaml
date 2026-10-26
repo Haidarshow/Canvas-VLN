@@ -23,7 +23,7 @@ actions:
   success_distance_m: 3.0
 save_trajectories: true
 resume: true
-output_dir: results/eval/canvas_vln/rxr_en_val_unseen
+output_dir: results/eval/canvas_vln/rxr_val_unseen
 
 short_horizon_turn_trace:
   max_turns: 6
