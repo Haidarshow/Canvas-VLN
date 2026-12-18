@@ -1,6 +1,6 @@
 # Canvas-VLN
 
-Anonymous code release for **Canvas-VLN**, a continuous vision-and-language navigation
+Official code release for **Canvas-VLN**, a continuous vision-and-language navigation
 (VLN-CE) model built on Qwen3-VL-8B-Instruct.
 
 Canvas-VLN predicts one of three outputs at every decision:
